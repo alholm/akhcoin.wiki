@@ -1,0 +1,1 @@
+draft: gossip, bitcoin/etherium approach, why libp2p (choosing golang is out of this article scope)
