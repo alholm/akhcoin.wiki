@@ -10,7 +10,8 @@ To fully understand these articles you have to be familiar with such concepts as
 4. [Time](/alholm/akhcoin/wiki/Time)
 5. [Double spending problem](/alholm/akhcoin/wiki/Double-spending-problem)
 6. [Other attacks](/akhcoin/wiki/Other-attacks)
-7. [Miscellaneous](/alholm/akhcoin/wiki/Miscellaneous)
+7. [Data storage](/akhcoin/wiki/Data-storage)
+8. [Miscellaneous](/alholm/akhcoin/wiki/Miscellaneous)
 
 ### Problems with current implementation
 1) New transaction may disappear if someone didn't include it in block. Increasing valid period leads to replaying possible
