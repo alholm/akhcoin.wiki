@@ -1,6 +1,6 @@
 Welcome to the akhcoin wiki!
 
-To fully understand these articles you have to be familiar with such concepts as blockchain, hashes, asymmetric cryptography, etc.
+To fully understand these articles you are supposed to be familiar with such concepts as blockchain, hashes, asymmetric cryptography, etc.
 
 ## Technical problems software engineer faces while implementing blockchain/cryptocurrency platform
 
